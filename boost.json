@@ -1,0 +1,24 @@
+{
+    "agents": [
+        "codex",
+        "opencode",
+        "gemini",
+        "junie"
+    ],
+    "guidelines": true,
+    "herd_mcp": false,
+    "mcp": true,
+    "packages": [
+        "laravel/ai",
+        "laravel/fortify"
+    ],
+    "sail": false,
+    "skills": [
+        "wayfinder-development",
+        "pest-testing",
+        "inertia-vue-development",
+        "tailwindcss-development",
+        "developing-with-ai-sdk",
+        "developing-with-fortify"
+    ]
+}
